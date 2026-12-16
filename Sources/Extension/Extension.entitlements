@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- App extensions must be sandboxed. -->
+  <key>com.apple.security.app-sandbox</key><true/>
+  <!-- Lets the extension hand the PDF to the app through a private temporary file
+       (mode 0600, deleted by the app as soon as it is read). -->
+  <key>com.apple.security.temporary-exception.files.absolute-path.read-write</key>
+  <array><string>/private/tmp/</string></array>
+</dict>
+</plist>

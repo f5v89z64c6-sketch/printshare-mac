@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>CFBundleDisplayName</key><string>PrintShare</string>
+  <key>CFBundleExecutable</key><string>PrintShare</string>
+  <key>CFBundleIdentifier</key><string>__BUNDLE_ID_PREFIX__.PrintShare</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>CFBundleName</key><string>PrintShare</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>__VERSION__</string>
+  <key>CFBundleVersion</key><string>__BUILD__</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>CFBundleIconName</key><string>AppIcon</string>
+  <key>CFBundleAllowMixedLocalizations</key><true/>
+  <key>CFBundleLocalizations</key>
+  <array><string>en</string><string>fr</string><string>de</string><string>es</string><string>it</string><string>nl</string><string>pt</string><string>pt-PT</string><string>sv</string><string>da</string><string>fi</string><string>nb</string><string>pl</string><string>cs</string><string>ru</string><string>uk</string><string>tr</string><string>ja</string><string>ko</string><string>zh-Hans</string><string>zh-Hant</string><string>ar</string><string>he</string></array>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>NSHumanReadableCopyright</key><string>MIT License</string>
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLName</key><string>__BUNDLE_ID_PREFIX__.PrintShare</string>
+      <key>CFBundleURLSchemes</key><array><string>printshare</string></array>
+    </dict>
+  </array>
+</dict>
+</plist>
