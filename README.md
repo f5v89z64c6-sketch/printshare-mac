@@ -8,7 +8,10 @@ document opened from business software…), printing usually means opening it
 in another app first. PrintShare adds a **Print** item to the Share menu: one
 click opens the usual macOS print dialog.
 
-<!-- Screenshot: docs/screenshot-share-menu.png (use docs/sample.pdf, never real documents) -->
+<p align="center">
+  <img src="docs/screenshot-share-menu.png" alt="Share menu with Print / Menu Partager avec Imprimer" width="49%">
+  <img src="docs/screenshot-print-dialog.png" alt="Print dialog opened by PrintShare / Fenêtre d'impression ouverte par PrintShare" width="49%">
+</p>
 
 ## Install
 
